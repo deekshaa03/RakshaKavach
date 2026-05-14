@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ProInput" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">14dp</item>
+        <item name="boxCornerRadiusTopEnd">14dp</item>
+        <item name="boxCornerRadiusBottomStart">14dp</item>
+        <item name="boxCornerRadiusBottomEnd">14dp</item>
+    </style>
+    <style name="ProToolbar" parent="Widget.MaterialComponents.Toolbar">
+        <item name="android:background">@color/colorPrimary</item>
+        <item name="titleTextColor">@android:color/white</item>
+    </style>
+    <style name="Theme.RakshaKavachPro" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#0D1B2A</item>
+        <item name="android:windowBackground">#121212</item>
+        <item name="android:statusBarColor">#060E17</item>
+    </style>
+    <style name="Theme.RakshaKavachPro.Splash" parent="Theme.RakshaKavachPro">
+        <item name="android:windowBackground">@color/colorPrimary</item>
+    </style>
+</resources>

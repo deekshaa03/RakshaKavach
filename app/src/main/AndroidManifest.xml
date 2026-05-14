@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.CALL_PHONE"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.RakshaKavachPro"
+        tools:targetApi="31">
+
+        <activity android:name=".presentation.auth.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.RakshaKavachPro.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:name=".presentation.auth.LoginActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".presentation.auth.SignupActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".presentation.dashboard.DashboardActivity" android:exported="false"/>
+        <activity android:name=".presentation.checklist.ChecklistActivity" android:exported="false"/>
+        <activity android:name=".presentation.ppe.PpeRecommendationActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".presentation.result.ResultActivity" android:exported="false"/>
+        <activity android:name=".presentation.incident.IncidentReportActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".presentation.history.HistoryActivity" android:exported="false"/>
+        <activity android:name=".presentation.sos.SosActivity" android:exported="false"/>
+        <activity android:name=".presentation.settings.SettingsActivity" android:exported="false"/>
+
+        <receiver android:name=".workers.NotificationReceiver" android:exported="false"/>
+
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:authorities="${applicationId}.androidx-startup"
+            android:exported="false"
+            tools:node="merge"/>
+    </application>
+</manifest>

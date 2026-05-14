@@ -1,0 +1,5 @@
+-keepattributes Signature
+-keepattributes *Annotation*
+-keep class com.google.firebase.** { *; }
+-keep class com.rakshakavachpro.data.model.** { *; }
+-keep class kotlin.** { *; }

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1073917544537",
+    "project_id": "rakshakavachpro-36fd3",
+    "storage_bucket": "rakshakavachpro-36fd3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1073917544537:android:3bbebc7bacb45e719c0948",
+        "android_client_info": {
+          "package_name": "com.rakshakavachpro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDLVAKLZ47M31YBjWiWb0gmcQq7smb2MOI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

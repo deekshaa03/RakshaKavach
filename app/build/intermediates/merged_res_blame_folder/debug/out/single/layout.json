@@ -1,0 +1,66 @@
+[
+    {
+        "merged": "com.rakshakavachpro.app-mergeDebugResources-89:/layout/activity_settings.xml",
+        "source": "com.rakshakavachpro.app-main-92:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.rakshakavachpro.app-mergeDebugResources-89:/layout/item_ppe_item.xml",
+        "source": "com.rakshakavachpro.app-main-92:/layout/item_ppe_item.xml"
+    },
+    {
+        "merged": "com.rakshakavachpro.app-mergeDebugResources-89:/layout/activity_result.xml",
+        "source": "com.rakshakavachpro.app-main-92:/layout/activity_result.xml"
+    },
+    {
+        "merged": "com.rakshakavachpro.app-mergeDebugResources-89:/layout/activity_ppe_recommendation.xml",
+        "source": "com.rakshakavachpro.app-main-92:/layout/activity_ppe_recommendation.xml"
+    },
+    {
+        "merged": "com.rakshakavachpro.app-mergeDebugResources-89:/layout/activity_dashboard.xml",
+        "source": "com.rakshakavachpro.app-main-92:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "com.rakshakavachpro.app-mergeDebugResources-89:/layout/activity_incident_report.xml",
+        "source": "com.rakshakavachpro.app-main-92:/layout/activity_incident_report.xml"
+    },
+    {
+        "merged": "com.rakshakavachpro.app-mergeDebugResources-89:/layout/activity_login.xml",
+        "source": "com.rakshakavachpro.app-main-92:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.rakshakavachpro.app-mergeDebugResources-89:/layout/activity_checklist.xml",
+        "source": "com.rakshakavachpro.app-main-92:/layout/activity_checklist.xml"
+    },
+    {
+        "merged": "com.rakshakavachpro.app-mergeDebugResources-89:/layout/item_safety_tip.xml",
+        "source": "com.rakshakavachpro.app-main-92:/layout/item_safety_tip.xml"
+    },
+    {
+        "merged": "com.rakshakavachpro.app-mergeDebugResources-89:/layout/item_incident.xml",
+        "source": "com.rakshakavachpro.app-main-92:/layout/item_incident.xml"
+    },
+    {
+        "merged": "com.rakshakavachpro.app-mergeDebugResources-89:/layout/activity_history.xml",
+        "source": "com.rakshakavachpro.app-main-92:/layout/activity_history.xml"
+    },
+    {
+        "merged": "com.rakshakavachpro.app-mergeDebugResources-89:/layout/activity_splash.xml",
+        "source": "com.rakshakavachpro.app-main-92:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.rakshakavachpro.app-mergeDebugResources-89:/layout/item_audit.xml",
+        "source": "com.rakshakavachpro.app-main-92:/layout/item_audit.xml"
+    },
+    {
+        "merged": "com.rakshakavachpro.app-mergeDebugResources-89:/layout/item_work_profile.xml",
+        "source": "com.rakshakavachpro.app-main-92:/layout/item_work_profile.xml"
+    },
+    {
+        "merged": "com.rakshakavachpro.app-mergeDebugResources-89:/layout/activity_sos.xml",
+        "source": "com.rakshakavachpro.app-main-92:/layout/activity_sos.xml"
+    },
+    {
+        "merged": "com.rakshakavachpro.app-mergeDebugResources-89:/layout/activity_signup.xml",
+        "source": "com.rakshakavachpro.app-main-92:/layout/activity_signup.xml"
+    }
+]

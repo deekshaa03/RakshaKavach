@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/colorBackground">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar"
+        android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"
+        android:background="@color/colorError" app:title="🆘 Emergency SOS"
+        app:titleTextColor="#FFFFFF" app:navigationIconTint="#FFFFFF"/>
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="20dp" android:gravity="center_horizontal">
+
+            <Button android:id="@+id/btnSosAlert" android:layout_width="180dp"
+                android:layout_height="180dp" android:layout_marginVertical="20dp"
+                android:text="SOS" android:textSize="28sp" android:textStyle="bold"
+                android:textColor="#FFFFFF" android:background="@drawable/bg_sos_pulse"
+                android:stateListAnimator="@null"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Tap SOS to alert your emergency contacts and safety team"
+                android:textColor="@color/colorTextSecondary" android:textSize="13sp"
+                android:gravity="center" android:layout_marginBottom="24dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Emergency Numbers" android:textColor="@color/colorTextPrimary"
+                android:textSize="16sp" android:textStyle="bold"
+                android:layout_marginBottom="14dp" android:layout_gravity="start"/>
+
+            <Button android:id="@+id/btnCallEmergency" android:layout_width="match_parent"
+                android:layout_height="56dp" android:layout_marginBottom="10dp"
+                android:text="🆘 National Emergency — 108"
+                android:textColor="#FFFFFF" android:textStyle="bold"
+                android:background="@drawable/bg_danger_btn" android:stateListAnimator="@null"/>
+
+            <Button android:id="@+id/btnCallAmbulance" android:layout_width="match_parent"
+                android:layout_height="56dp" android:layout_marginBottom="10dp"
+                android:text="🚑 Ambulance — 102"
+                android:textColor="#FFFFFF" android:textStyle="bold"
+                android:background="@drawable/bg_danger_btn" android:stateListAnimator="@null"/>
+
+            <Button android:id="@+id/btnCallFire" android:layout_width="match_parent"
+                android:layout_height="56dp" android:layout_marginBottom="10dp"
+                android:text="🔥 Fire Brigade — 101"
+                android:textColor="#FFFFFF" android:textStyle="bold"
+                android:background="@drawable/bg_navy_btn" android:stateListAnimator="@null"/>
+
+            <Button android:id="@+id/btnCallPolice" android:layout_width="match_parent"
+                android:layout_height="56dp" android:layout_marginBottom="24dp"
+                android:text="🚔 Police — 100"
+                android:textColor="#FFFFFF" android:textStyle="bold"
+                android:background="@drawable/bg_navy_btn" android:stateListAnimator="@null"/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

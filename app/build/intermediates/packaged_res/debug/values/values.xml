@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorAccent">#FF6B35</color>
+    <color name="colorAccentLight">#FF9A6C</color>
+    <color name="colorBackground">#F2F6FC</color>
+    <color name="colorCritical">#9C0000</color>
+    <color name="colorDivider">#E4EBF5</color>
+    <color name="colorError">#FF1744</color>
+    <color name="colorGold">#FFB800</color>
+    <color name="colorInfo">#448AFF</color>
+    <color name="colorPrimary">#0D1B2A</color>
+    <color name="colorPrimaryDark">#060E17</color>
+    <color name="colorPrimaryLight">#1B3A5C</color>
+    <color name="colorSuccess">#00E676</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorTextHint">#9BB0C4</color>
+    <color name="colorTextPrimary">#0D1B2A</color>
+    <color name="colorTextSecondary">#546E8A</color>
+    <color name="colorWarning">#FF8C00</color>
+    <color name="statusBarColor">#060E17</color>
+    <dimen name="btn_height">56dp</dimen>
+    <dimen name="btn_radius">16dp</dimen>
+    <dimen name="card_elevation">6dp</dimen>
+    <dimen name="card_radius">20dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+    <dimen name="spacing_xs">4dp</dimen>
+    <string name="app_name">Raksha Kavach Pro</string>
+    <string name="app_tagline">Industrial Safety Intelligence</string>
+    <string name="gcm_defaultSenderId" translatable="false">1073917544537</string>
+    <string name="google_api_key" translatable="false">AIzaSyDLVAKLZ47M31YBjWiWb0gmcQq7smb2MOI</string>
+    <string name="google_app_id" translatable="false">1:1073917544537:android:3bbebc7bacb45e719c0948</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDLVAKLZ47M31YBjWiWb0gmcQq7smb2MOI</string>
+    <string name="google_storage_bucket" translatable="false">rakshakavachpro-36fd3.firebasestorage.app</string>
+    <string name="project_id" translatable="false">rakshakavachpro-36fd3</string>
+    <style name="ProInput" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">14dp</item>
+        <item name="boxCornerRadiusTopEnd">14dp</item>
+        <item name="boxCornerRadiusBottomStart">14dp</item>
+        <item name="boxCornerRadiusBottomEnd">14dp</item>
+        <item name="boxStrokeColor">#E4EBF5</item>
+        <item name="boxBackgroundColor">#FFFFFF</item>
+    </style>
+    <style name="ProToolbar" parent="Widget.MaterialComponents.Toolbar">
+        <item name="android:background">@color/colorPrimary</item>
+        <item name="titleTextColor">@android:color/white</item>
+    </style>
+    <style name="Theme.RakshaKavachPro" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryDark</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">@color/colorAccent</item>
+        <item name="colorSecondaryVariant">@color/colorAccent</item>
+        <item name="colorOnSecondary">@android:color/white</item>
+        <item name="android:statusBarColor">@color/statusBarColor</item>
+        <item name="android:navigationBarColor">@color/colorPrimary</item>
+        <item name="android:windowBackground">@color/colorBackground</item>
+    </style>
+    <style name="Theme.RakshaKavachPro.Splash" parent="Theme.RakshaKavachPro">
+        <item name="android:windowBackground">@color/colorPrimary</item>
+        <item name="android:statusBarColor">@color/colorPrimary</item>
+        <item name="android:navigationBarColor">@color/colorPrimary</item>
+    </style>
+</resources>

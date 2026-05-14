@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/colorBackground">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+
+        <androidx.cardview.widget.CardView android:id="@+id/cardHeader"
+            android:layout_width="match_parent" android:layout_height="220dp"
+            android:layout_marginBottom="16dp" app:cardCornerRadius="24dp" app:cardElevation="8dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+                android:orientation="vertical" android:gravity="center" android:padding="24dp">
+                <TextView android:id="@+id/tvEmoji" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="✅" android:textSize="60sp"/>
+                <TextView android:id="@+id/tvRiskLevel" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="SAFE"
+                    android:textColor="#FFFFFF" android:textSize="30sp" android:textStyle="bold" android:layout_marginTop="8dp"/>
+                <TextView android:id="@+id/tvRiskScore" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="Risk Score: 0 / 100"
+                    android:textColor="#DDFFFFFF" android:textSize="14sp" android:layout_marginTop="4dp"/>
+                <TextView android:id="@+id/tvLocation" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:textColor="#BBFFFFFF" android:textSize="13sp" android:layout_marginTop="4dp"/>
+                <TextView android:id="@+id/tvWorkType" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:textColor="#BBFFFFFF" android:textSize="13sp" android:layout_marginTop="2dp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginBottom="14dp"
+            app:cardCornerRadius="20dp" app:cardElevation="4dp" app:cardBackgroundColor="#FFFFFF">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="20dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="10dp">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="Safety Score"
+                        android:textColor="@color/colorTextPrimary" android:textSize="15sp" android:textStyle="bold"/>
+                    <TextView android:id="@+id/tvSafetyScore" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="100%"
+                        android:textColor="@color/colorSuccess" android:textSize="20sp" android:textStyle="bold"/>
+                </LinearLayout>
+                <ProgressBar android:id="@+id/progressSafety"
+                    style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+                    android:layout_width="match_parent" android:layout_height="12dp"
+                    android:max="100" android:progress="100" android:progressTint="@color/colorSuccess"
+                    android:progressBackgroundTint="#EEEEEE"/>
+                <TextView android:id="@+id/tvMessage" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:layout_marginTop="14dp"
+                    android:textColor="@color/colorTextSecondary" android:textSize="13sp"
+                    android:lineSpacingMultiplier="1.4"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginBottom="14dp"
+            app:cardCornerRadius="20dp" app:cardElevation="4dp" app:cardBackgroundColor="#FFFFFF">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="20dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="PPE Status" android:textColor="@color/colorTextPrimary"
+                    android:textSize="15sp" android:textStyle="bold" android:layout_marginBottom="14dp"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:weightSum="2">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:id="@+id/tvHelmet" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:textSize="14sp" android:paddingVertical="4dp"/>
+                        <TextView android:id="@+id/tvGloves" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:textSize="14sp" android:paddingVertical="4dp"/>
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:id="@+id/tvBoots" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:textSize="14sp" android:paddingVertical="4dp"/>
+                        <TextView android:id="@+id/tvGoggles" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:textSize="14sp" android:paddingVertical="4dp"/>
+                    </LinearLayout>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp"
+                    android:background="@color/colorDivider" android:layout_marginVertical="10dp"/>
+                <TextView android:id="@+id/tvMissing" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:textSize="13sp"
+                    android:textColor="@color/colorError" android:textStyle="bold"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <Button android:id="@+id/btnDashboard" android:layout_width="match_parent"
+            android:layout_height="54dp" android:text="GO TO DASHBOARD"
+            android:textColor="#FFFFFF" android:textStyle="bold"
+            android:background="@drawable/bg_navy_btn" android:stateListAnimator="@null"
+            android:layout_marginBottom="10dp"/>
+        <Button android:id="@+id/btnNewAudit" android:layout_width="match_parent"
+            android:layout_height="54dp" android:text="NEW AUDIT"
+            android:textColor="@color/colorPrimary" android:textStyle="bold"
+            android:background="@drawable/bg_card_white" android:stateListAnimator="@null"
+            android:layout_marginBottom="24dp"/>
+    </LinearLayout>
+</ScrollView>
